@@ -9,3 +9,4 @@
 4. **Live Pharmacy Partner Sync Portal**: Toggle stock availability as a pharmacy owner and watch updates reflect immediately in the patient finder.
 5. **Bio-Equivalent Generic Fallback**: Recommends DRAP-approved generic alternatives when brand-name stock is critically low.
 
+**Vercel Deployed Link**: https://dawarelay.vercel.app/
