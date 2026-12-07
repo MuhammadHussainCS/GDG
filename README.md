@@ -9,6 +9,3 @@
 4. **Live Pharmacy Partner Sync Portal**: Toggle stock availability as a pharmacy owner and watch updates reflect immediately in the patient finder.
 5. **Bio-Equivalent Generic Fallback**: Recommends DRAP-approved generic alternatives when brand-name stock is critically low.
 
-## Zero-Config Deployment on Vercel
-1. Upload all files in this folder (`index.html`, `styles.css`, `data.js`, `app.js`, `README.md`) to a new GitHub repository.
-2. Go to [vercel.com/new](https://vercel.com/new), import the GitHub repository, keep all default settings ("Other" / static site, no build command), and click **Deploy**.
